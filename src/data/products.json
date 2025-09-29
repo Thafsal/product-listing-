@@ -1,0 +1,402 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 499,
+    "category": "T-Shirts",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c"
+  },
+  {
+    "id": 2,
+    "name": "Blue Denim Jeans",
+    "price": 1499,
+    "category": "Jeans",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+  },
+  {
+    "id": 3,
+    "name": "Black Hoodie",
+    "price": 1199,
+    "category": "Hoodies",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 4,
+    "name": "Leather Jacket",
+    "price": 2999,
+    "category": "Jackets",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+  },
+  {
+    "id": 5,
+    "name": "Summer Floral Dress",
+    "price": 1799,
+    "category": "Dresses",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1465156799763-2c087c332922"
+  },
+  {
+    "id": 6,
+    "name": "Red Silk Saree",
+    "price": 3499,
+    "category": "Sarees",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+  },
+  {
+    "id": 7,
+    "name": "Casual Kurta",
+    "price": 999,
+    "category": "Kurtas",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  },
+  {
+    "id": 8,
+    "name": "Running Sneakers",
+    "price": 2299,
+    "category": "Footwear",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 9,
+    "name": "Formal Black Shirt",
+    "price": 1199,
+    "category": "Shirts",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1460857018304-4bfb7d1ba9d0"
+  },
+  {
+    "id": 10,
+    "name": "Woolen Sweater",
+    "price": 1599,
+    "category": "Sweaters",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1"
+  },
+  {
+    "id": 11,
+    "name": "Green Polo T-Shirt",
+    "price": 599,
+    "category": "T-Shirts",
+    "rating": 4.0,
+    "image": "https://images.unsplash.com/photo-1484517186945-999d6845ed82"
+  },
+  {
+    "id": 12,
+    "name": "Slim Fit Jeans",
+    "price": 1699,
+    "category": "Jeans",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1530847887473-62c1e1b80ea0"
+  },
+  {
+    "id": 13,
+    "name": "Grey Hoodie",
+    "price": 1299,
+    "category": "Hoodies",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+  },
+  {
+    "id": 14,
+    "name": "Denim Jacket",
+    "price": 2499,
+    "category": "Jackets",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 15,
+    "name": "Evening Gown",
+    "price": 3999,
+    "category": "Dresses",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 16,
+    "name": "Cotton Saree",
+    "price": 2599,
+    "category": "Sarees",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1465101046530-73398c7f28ca"
+  },
+  {
+    "id": 17,
+    "name": "Printed Kurta",
+    "price": 899,
+    "category": "Kurtas",
+    "rating": 4.0,
+    "image": "https://images.unsplash.com/photo-1512047556640-7b28ff1d7f84"
+  },
+  {
+    "id": 18,
+    "name": "Leather Boots",
+    "price": 3199,
+    "category": "Footwear",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  },
+  {
+    "id": 19,
+    "name": "Checked Shirt",
+    "price": 1299,
+    "category": "Shirts",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a"
+  },
+  {
+    "id": 20,
+    "name": "Cashmere Sweater",
+    "price": 2599,
+    "category": "Sweaters",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 21,
+    "name": "V-Neck T-Shirt",
+    "price": 699,
+    "category": "T-Shirts",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1489987707025-afc232f7ea0f"
+  },
+  {
+    "id": 22,
+    "name": "Ripped Jeans",
+    "price": 1899,
+    "category": "Jeans",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c"
+  },
+  {
+    "id": 23,
+    "name": "Oversized Hoodie",
+    "price": 1499,
+    "category": "Hoodies",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 24,
+    "name": "Bomber Jacket",
+    "price": 2799,
+    "category": "Jackets",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 25,
+    "name": "Cocktail Dress",
+    "price": 3299,
+    "category": "Dresses",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1465156799763-2c087c332922"
+  },
+  {
+    "id": 26,
+    "name": "Designer Silk Saree",
+    "price": 4599,
+    "category": "Sarees",
+    "rating": 5.0,
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+  },
+  {
+    "id": 27,
+    "name": "Casual Kurta Set",
+    "price": 1199,
+    "category": "Kurtas",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  },
+  {
+    "id": 28,
+    "name": "Running Shoes",
+    "price": 2499,
+    "category": "Footwear",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 29,
+    "name": "Formal White Shirt",
+    "price": 1399,
+    "category": "Shirts",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1465101178521-c5c5686df4b2"
+  },
+  {
+    "id": 30,
+    "name": "Striped Sweater",
+    "price": 1699,
+    "category": "Sweaters",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1542068829-1115f7259450"
+  },
+  {
+    "id": 31,
+    "name": "Round Neck T-Shirt",
+    "price": 599,
+    "category": "T-Shirts",
+    "rating": 4.0,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+  },
+  {
+    "id": 32,
+    "name": "Straight Fit Jeans",
+    "price": 1599,
+    "category": "Jeans",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1514866328811-1eac76030387"
+  },
+  {
+    "id": 33,
+    "name": "Graphic Hoodie",
+    "price": 1399,
+    "category": "Hoodies",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 34,
+    "name": "Puffer Jacket",
+    "price": 3199,
+    "category": "Jackets",
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 35,
+    "name": "Maxi Dress",
+    "price": 2199,
+    "category": "Dresses",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1465156799763-2c087c332922"
+  },
+  {
+    "id": 36,
+    "name": "Party Wear Saree",
+    "price": 3899,
+    "category": "Sarees",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+  },
+  {
+    "id": 37,
+    "name": "Cotton Kurta",
+    "price": 799,
+    "category": "Kurtas",
+    "rating": 4.1,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  },
+  {
+    "id": 38,
+    "name": "Casual Loafers",
+    "price": 1999,
+    "category": "Footwear",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 39,
+    "name": "Oxford Shirt",
+    "price": 1499,
+    "category": "Shirts",
+    "rating": 4.4,
+    "image": "https://images.unsplash.com/photo-1465101178521-c5c5686df4b2"
+  },
+  {
+    "id": 40,
+    "name": "Knitted Sweater",
+    "price": 1899,
+    "category": "Sweaters",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1"
+  },
+  {
+    "id": 41,
+    "name": "Basic Black T-Shirt",
+    "price": 499,
+    "category": "T-Shirts",
+    "rating": 4.0,
+    "image": "https://images.unsplash.com/photo-1512436991641-6745cdb1723f"
+  },
+  {
+    "id": 42,
+    "name": "Skinny Jeans",
+    "price": 1799,
+    "category": "Jeans",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1514866328811-1eac76030387"
+  },
+  {
+    "id": 43,
+    "name": "Zip-Up Hoodie",
+    "price": 1499,
+    "category": "Hoodies",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1515378791036-0648a3ef77b2"
+  },
+  {
+    "id": 44,
+    "name": "Blazer Jacket",
+    "price": 3499,
+    "category": "Jackets",
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1465101178521-c5c5686df4b2"
+  },
+  {
+    "id": 45,
+    "name": "Casual Day Dress",
+    "price": 1999,
+    "category": "Dresses",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1465156799763-2c087c332922"
+  },
+  {
+    "id": 46,
+    "name": "Banarasi Saree",
+    "price": 4999,
+    "category": "Sarees",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e"
+  },
+  {
+    "id": 47,
+    "name": "Embroidered Kurta",
+    "price": 1599,
+    "category": "Kurtas",
+    "rating": 4.3,
+    "image": "https://images.unsplash.com/photo-1517841905240-472988babdf9"
+  },
+  {
+    "id": 48,
+    "name": "Sports Sneakers",
+    "price": 2599,
+    "category": "Footwear",
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1513104890138-7c749659a591"
+  },
+  {
+    "id": 49,
+    "name": "Plaid Shirt",
+    "price": 1399,
+    "category": "Shirts",
+    "rating": 4.2,
+    "image": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a"
+  },
+  {
+    "id": 50,
+    "name": "Wool Blend Sweater",
+    "price": 2099,
+    "category": "Sweaters",
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1454023492550-5696f8ff10e1"
+  }
+]
